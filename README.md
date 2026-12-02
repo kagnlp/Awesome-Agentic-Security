@@ -930,6 +930,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 15. TRISM†: **"TRISM for Agentic AI: A Review of Trust, Risk, and Security Management in LLM-Based Agentic Multi-Agent Systems"**.
     *Shaina Raza et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2506.04133)]
 
+16. Soloknuckle: **"Open-source local CLI and MCP server for AI-assisted development hygiene"**.
+    *z99wE.* GitHub 2026. [[GitHub](https://github.com/z99wE/soloknuckle)]
+
 16. Trustworthy-Agentic†: **"Trustworthy Agentic AI Systems: A Cross-Layer Review of Architectures, Threat Models, and Governance Strategies"**.
     *Ibrahim Adabara et al.* F1000Research 2025. [[Paper](https://f1000research.com/articles/14-905)]
 
