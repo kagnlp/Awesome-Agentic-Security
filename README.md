@@ -933,40 +933,40 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 16. Soloknuckle: **"Open-source local CLI and MCP server for AI-assisted development hygiene"**.
     *z99wE.* GitHub 2026. [[GitHub](https://github.com/z99wE/soloknuckle)]
 
-16. Trustworthy-Agentic†: **"Trustworthy Agentic AI Systems: A Cross-Layer Review of Architectures, Threat Models, and Governance Strategies"**.
+17.  Trustworthy-Agentic†: **"Trustworthy Agentic AI Systems: A Cross-Layer Review of Architectures, Threat Models, and Governance Strategies"**.
     *Ibrahim Adabara et al.* F1000Research 2025. [[Paper](https://f1000research.com/articles/14-905)]
 
-17. ModelGuard: **"ModelGuard: Information-Theoretic Defense Against Model Extraction Attacks"**.
+18.  ModelGuard: **"ModelGuard: Information-Theoretic Defense Against Model Extraction Attacks"**.
     *Minxue Tang et al.* USENIX Security 2024. [[Paper](https://www.usenix.org/conference/usenixsecurity24/presentation/tang)][[Github](https://github.com/Yoruko-Tang/ModelGuard)]
 
-18. Security-Of-AI-Agents: **"Security of AI Agents"**.
+19.  Security-Of-AI-Agents: **"Security of AI Agents"**.
     *Yifeng He et al.* arXiv 2024. [[Paper](https://arxiv.org/abs/2406.08689)][[Github](https://github.com/SecurityLab-UCD/ai-agent-security)]
 
-19. Threat-Model: **"Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents"**.
+20.  Threat-Model: **"Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents"**.
     *Vineeth Sai Narajala and Om Narayan.* arXiv 2025. [[Paper](https://arxiv.org/abs/2504.19956)]
 
-20. CaMeL-Foundations: **"Systems Security Foundations for Agentic Computing"**.
+21.  CaMeL-Foundations: **"Systems Security Foundations for Agentic Computing"**.
     *Mihai Christodorescu et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2512.01295)]
 
-21. Spotlighting: **"Defending Against Indirect Prompt Injection Attacks With Spotlighting"**.
+22.  Spotlighting: **"Defending Against Indirect Prompt Injection Attacks With Spotlighting"**.
     *Keegan Hines et al.* CAMLIS 2024. [[Paper](https://arxiv.org/abs/2403.14720)]
 
-22. StruQ: **"StruQ: Defending Against Prompt Injection with Structured Queries"**.
+23.  StruQ: **"StruQ: Defending Against Prompt Injection with Structured Queries"**.
     *Sizhe Chen et al.* USENIX Security 2025. [[Paper](https://arxiv.org/abs/2402.06363)][[Github](https://github.com/Sizhe-Chen/StruQ)]
 
-23. Bounded Agents†: **"Bounded Agents: Delegation Security for Multi-Agent AI Systems"**.
+24.  Bounded Agents†: **"Bounded Agents: Delegation Security for Multi-Agent AI Systems"**.
     *Xabier Muruaga.* arXiv 2026. [[Paper](https://arxiv.org/abs/2608.15888)][[Github](https://github.com/xmuruaga/bounded-agents)]
 
-24. AgentDojo: **"AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"**.
+25.  AgentDojo: **"AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"**.
     *Edoardo Debenedetti et al.* NeurIPS 2024. [[Paper](https://arxiv.org/abs/2406.13352)][[Github](https://github.com/ethz-spylab/agentdojo)]
 
-25. Portable-Agent-Memory: **"Portable Agent Memory: A Protocol for Cryptographically-Verified Memory Transfer Across Heterogeneous AI Agents"**.
+26.  Portable-Agent-Memory: **"Portable Agent Memory: A Protocol for Cryptographically-Verified Memory Transfer Across Heterogeneous AI Agents"**.
     *Santhosh Kumar Ravindran.* arXiv 2026. [[Paper](https://arxiv.org/abs/2605.11032)]
 
-26. Threshold-ECDSA: **"An Efficient Multiparty Threshold ECDSA Protocol against Malicious Adversaries for Blockchain-Based LLMs"**.
+27.  Threshold-ECDSA: **"An Efficient Multiparty Threshold ECDSA Protocol against Malicious Adversaries for Blockchain-Based LLMs"**.
     *Jingyi Wang et al.* IET Information Security 2024. [[Paper](https://doi.org/10.1049/2024/2252865)]
 
-27. LeaseGuard†: **"LeaseGuard: Incumbent-Preserving Admission Control for Privileged LLM Agents"**.
+28.  LeaseGuard†: **"LeaseGuard: Incumbent-Preserving Admission Control for Privileged LLM Agents"**.
     *Junru Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2609.24077)]
 
 ##### Multi-Agent Security
