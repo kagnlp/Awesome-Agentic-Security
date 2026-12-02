@@ -44,6 +44,8 @@ N.  ShortName†: **"Full Paper Title"**.
     *First Author et al.* Venue Year. [[Paper](https://link-to-paper)][[GitHub](https://link-to-code)]
 ```
 
+Tools without an accompanying paper are accepted only if they directly address the security of LLM agents and come with a technical write-up or have meaningful community adoption.
+
 ## Survey Introduction
 
 The move from passive language models to autonomous LLM-agents marks a major shift in cybersecurity. These agents can plan, invoke tools, and act in an external environment while observing feedback and adapting their actions. They can help with both attacking and defending systems, yet the same autonomy enlarges the attack surface: the safety alignment of a base model does not reliably transfer once it is given tools, memory, and autonomy.
