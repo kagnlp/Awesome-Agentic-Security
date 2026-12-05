@@ -1059,6 +1059,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 19. LEASH†: **"LEASH: Stay Safe in Agentic Robotics"**.
     *Qinfeng Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2611.14115)][[Github](https://github.com/zhuqinfeng1999/LEASH)]
 
+20. Firebreak†: **"I had my own security tool audited before opening it. It took six reviews."**
+    *Basar Tuncay.* Technical write-up 2026. [[Write-up](https://basartuncay.github.io/notes/firebreak-six-reviews/)][[Github](https://github.com/basartuncay/firebreak)]
+
 ##### Security Operations
 
 1.  IRIS: **"IRIS: LLM-Assisted Static Analysis for Detecting Security Vulnerabilities"**.
