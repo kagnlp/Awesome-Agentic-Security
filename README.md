@@ -1059,6 +1059,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 19. LEASH†: **"LEASH: Stay Safe in Agentic Robotics"**.
     *Qinfeng Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2611.14115)][[Github](https://github.com/zhuqinfeng1999/LEASH)]
 
+20. HaloGuard-2.0†: **"HaloGuard 2.0: An Open-Weights Constitutional Output Guard for Multilingual Response Safety"**.
+    *Ashmiya Lenin et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2611.02134)][[Hugging Face](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B)]
+
 ##### Security Operations
 
 1.  IRIS: **"IRIS: LLM-Assisted Static Analysis for Detecting Security Vulnerabilities"**.
