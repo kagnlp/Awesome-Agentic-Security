@@ -1059,6 +1059,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 19. LEASH†: **"LEASH: Stay Safe in Agentic Robotics"**.
     *Qinfeng Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2611.14115)][[Github](https://github.com/zhuqinfeng1999/LEASH)]
 
+20. Behavioral Canarying†: **"Behavioral Canarying for Prompt Injection: Powerless Model Probes with Explicit Coverage Semantics"**.
+    *Rolando Bosch.* Zenodo 2026. [[Paper](https://doi.org/10.5281/zenodo.21820059)]
+
 ##### Security Operations
 
 1.  IRIS: **"IRIS: LLM-Assisted Static Analysis for Detecting Security Vulnerabilities"**.
