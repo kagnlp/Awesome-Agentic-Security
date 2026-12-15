@@ -897,7 +897,7 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
     *Feiran Jia et al.* ACL 2025. [[Paper](https://aclanthology.org/2025.acl-long.1435/)]
 
 4.  CaMeL†: **"Defeating Prompt Injections by Design"**.
-    *Edoardo Debenedetti et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2503.18813)][[Github](https://github.com/google-research/camel-prompt-injection)]
+    *Edoardo Debenedetti et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2503.18813)][[Github](https://github.com/google-research/camel-prompt-injection)][[Independent implementation: camelguard](https://github.com/aniketatgithub/camelguard)]
 
 5.  SkillFortify†: **"Formal Analysis and Supply Chain Security for Agentic AI Skills"**.
     *Varun Pratap Bhardwaj.* Zenodo 2026. [[Paper](https://doi.org/10.5281/zenodo.18787663)][[Github](https://github.com/varun369/skillfortify)]
