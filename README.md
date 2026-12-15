@@ -968,6 +968,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 27. LeaseGuard†: **"LeaseGuard: Incumbent-Preserving Admission Control for Privileged LLM Agents"**.
     *Junru Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2609.24077)]
 
+28. AmbientAuthority†: **"Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents"**.
+    *Faouzi El Yagoubi et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2612.07857)][[GitHub](https://github.com/yagobski/EvoPrivacy)]
+
 ##### Multi-Agent Security
 
 1.  D-CIPHER: **"D-CIPHER: Dynamic Collaborative Intelligent Multi-Agent System with Planner and Heterogeneous Executors for Offensive Security"**.
