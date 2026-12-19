@@ -968,6 +968,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 27. LeaseGuard†: **"LeaseGuard: Incumbent-Preserving Admission Control for Privileged LLM Agents"**.
     *Junru Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2609.24077)]
 
+28. ASC†: **"Fail-Closed Authorization for Tool-Using AI Agents: A Capability Contract and Case Study"**.
+    *Andrey Lesnikov.* Zenodo 2026. [[Paper](https://doi.org/10.5281/zenodo.24075886)][[GitHub](https://github.com/justrunme/agent-security-contract)]
+
 ##### Multi-Agent Security
 
 1.  D-CIPHER: **"D-CIPHER: Dynamic Collaborative Intelligent Multi-Agent System with Planner and Heterogeneous Executors for Offensive Security"**.
