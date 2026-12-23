@@ -44,7 +44,7 @@ N.  ShortName†: **"Full Paper Title"**.
     *First Author et al.* Venue Year. [[Paper](https://link-to-paper)][[GitHub](https://link-to-code)]
 ```
 
-Tools without an accompanying paper are accepted only if they directly address the security of LLM agents and come with a technical write-up or have meaningful community adoption.
+Tools without an accompanying paper are accepted only if they directly address the security of LLM agents, come with a technical write-up, and have meaningful community adoption.
 
 ## Survey Introduction
 
