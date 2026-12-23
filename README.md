@@ -827,7 +827,7 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
     *Xiaoxue Ren et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2510.12200)][[GitHub](https://github.com/GUI-Agent/HackWorld)]
 
 20. AgentLeak†: **"AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems"**.
-    *Faouzi El Yagoubi et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2602.11510)][[GitHub](https://github.com/Privatris/AgentLeak)]
+    *Faouzi El Yagoubi et al.* IEEE Access 2026. [[Paper](https://doi.org/10.1109/ACCESS.2026.3704541)][[GitHub](https://github.com/Privatris/AgentLeak)]
 
 ##### Execution Environments
 
