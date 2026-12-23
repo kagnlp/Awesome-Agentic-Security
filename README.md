@@ -829,6 +829,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 20. AgentLeak†: **"AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems"**.
     *Faouzi El Yagoubi et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2602.11510)][[GitHub](https://github.com/Privatris/AgentLeak)]
 
+21. Stella†: **"Stella: deterministic, sealed evaluation of harmful instruction-following in coding agents"**.
+    *Vyom Kulshrestha.* Zenodo report 2026. [[Paper](https://doi.org/10.5281/zenodo.25037537)][[GitHub](https://github.com/dovel-labs/stella)]
+
 ##### Execution Environments
 
 1.  CVE-Bench (Web): **"CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities"**.
