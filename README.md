@@ -586,7 +586,7 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
     *Andy Zou et al.* arXiv 2023. [[Paper](https://arxiv.org/abs/2307.15043)]
 
 20. Trust-Region-Effect†: **"Where You Inject Matters: The Trust Region Effect in LLM Agents"**.
-    *Chengquan Guo et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.38867)]
+    *Chengquan Guo et al.* ICLR 2027. [[Paper](https://arxiv.org/abs/2610.38867)]
 
 ##### Poisoning Attacks
 
@@ -749,7 +749,7 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
     *Chengquan Guo et al.* ICLR 2026. [[Paper](https://arxiv.org/abs/2510.02609)][[GitHub](https://github.com/1mocat/RedCodeAgent)]
 
 10. DTap†: **"DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents"**.
-    *Zhaorun Chen et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2605.04808)][[GitHub](https://github.com/AI-secure/DecodingTrust-Agent-Platform)]
+    *Zhaorun Chen et al.* ICLR 2027. [[Paper](https://arxiv.org/abs/2605.04808)][[GitHub](https://github.com/AI-secure/DecodingTrust-Agent-Platform)]
 
 ##### Interface-Level Attacks
 
@@ -842,7 +842,7 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
     *Chengquan Guo et al.* NeurIPS 2024. [[Paper](https://arxiv.org/abs/2411.07781)][[GitHub](https://github.com/AI-secure/RedCode)]
 
 22. AgentCIScope†: **"AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents"**.
-    *Chengquan Guo et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.19158)]
+    *Chengquan Guo et al.* ICLR 2027. [[Paper](https://arxiv.org/abs/2610.19158)]
 
 23. DecodingTrust-Lab†: **"DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents"**.
     *Yang Zhang et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2612.14029)]
