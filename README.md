@@ -809,16 +809,16 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
     *Priyanshu Kumar et al.* ICLR 2025. [[Paper](https://arxiv.org/abs/2405.18561)]
 
 11. MCPTox: **"MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers"**.
-    *Zhiqiang Wang et al.* AAAI 2026. [[Paper](https://arxiv.org/abs/2510.15994)][[GitHub](https://github.com/dongsenzhang/MSB)]
+    *Zhiqiang Wang et al.* AAAI 2026. [[Paper](https://arxiv.org/abs/2508.14925)][[GitHub](https://github.com/zhiqiangwang4/MCPTox-Benchmark)]
 
 12. MCP-SafetyBench: **"MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers"**.
     *Xuanjun Zong et al.* ICLR 2026. [[Paper](https://openreview.net/forum?id=7XYjeL46co)][[GitHub](https://github.com/xjzzzzzzzz/MCPSafety)]
 
 13. MSB: **"MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents"**.
-    *D. Zhang et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2510.15994)][[GitHub](https://github.com/dongsenzhang/MSB)]
+    *D. Zhang et al.* ICLR 2026. [[Paper](https://arxiv.org/abs/2510.15994)][[GitHub](https://github.com/dongsenzhang/MSB)]
 
 14. WASP: **"WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks"**.
-    *Ivan Evtimov et al.* NeurIPS 2026. [[Paper](https://arxiv.org/abs/2506.08136)]
+    *Ivan Evtimov et al.* NeurIPS 2025. [[Paper](https://arxiv.org/abs/2504.18575)][[GitHub](https://github.com/facebookresearch/wasp)]
 
 15. PoisonBench: **"PoisonBench: Assessing Large Language Model Vulnerability to Poisoned Preference Data"**.
     *Tingchen Fu et al.* ICML 2025. [[Paper](https://openreview.net/pdf?id=21kAulloDG)][[Github](https://github.com/TingchenFu/PoisonBench)]
