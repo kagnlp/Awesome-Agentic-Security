@@ -847,6 +847,9 @@ Throughout the survey, an end-to-end agentic operation is modeled as an eight-st
 23. DecodingTrust-Lab†: **"DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents"**.
     *Yang Zhang et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2612.14029)]
 
+24. AgentTell†: **"AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents"**.
+    *Asif Shahriar et al.* ICLR 2027. [[Paper](https://openreview.net/forum?id=YQeWgbsnPt)][[GitHub](https://github.com/kagnlp/AgentTell)]
+
 ##### Execution Environments
 
 1.  CVE-Bench (Web): **"CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities"**.
